@@ -30,16 +30,16 @@ CATEGORIAS = [
     {
         "id": "junior", "nombre": "Junior",
         "hojas": {"fixture": "Fixture JUNIOR", "goleadores": "Goleadores JUNIOR", "sancionados": "Sancionados JUNIOR"},
-        "equipos": ["Internazionale", "Lazio", "Napoli", "Vecchia", "Scuola Junior"],
-        "alias": {"Internazionales": "Internazionale", "Inter": "Internazionale", "Scuola": "Scuola Junior"},
+        "equipos": ["Internazionale", "Lazio", "Napoli", "Vecchia", "Scuola Junior", "Lombardia F.C."],
+        "alias": {"Internazionales": "Internazionale", "Inter": "Internazionale", "Scuola": "Scuola Junior",
+                  "Lombardia": "Lombardia F.C."},
     },
     {
         "id": "senior", "nombre": "Senior-Super",
         "hojas": {"fixture": "Fixture SEN-SUPER", "goleadores": "Goleadores SENIOR", "sancionados": "Sancionados SENIOR"},
-        "equipos": ["Tanqueray", "Inter F.C.", "Quaranta Milan", "Cagliari Senior", "Match Point",
-                    "La Cossa Nostra", "Sampdoria", "Scuola Senior"],
-        "alias": {"Inter": "Inter F.C.", "La Cosa Nostra": "La Cossa Nostra", "Cagliari": "Cagliari Senior",
-                  "Scuola": "Scuola Senior", "Quaranta": "Quaranta Milan"},
+        "equipos": ["Tanqueray", "Cagliari Senior", "Match Point", "La Cossa Nostra", "Sampdoria", "Scuola Senior"],
+        "alias": {"C.A. Tanqueray": "Tanqueray", "La Cosa Nostra": "La Cossa Nostra", "Cagliari": "Cagliari Senior",
+                  "Scuola": "Scuola Senior"},
     },
     {
         "id": "dorados", "nombre": "Dorados",
@@ -249,6 +249,8 @@ def leer_fixture(ws, cat, equipo, avisos):
             avisos.append(f"{donde}: hay un solo marcador escrito ({local} vs {visita}); queda como pendiente.")
             gl = gv = None
         if hora is None:
+            if not (local or visita):
+                continue  # cupo vacío sin horario (p. ej. fecha recuperativa por definir)
             raise ErrorPlanilla(f"{donde}: partido sin horario.")
         actual["partidos"].append({"hora": hora, "cancha": cancha, "local": local, "visita": visita,
                                    "gl": gl, "gv": gv})

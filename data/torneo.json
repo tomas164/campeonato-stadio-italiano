@@ -1,15 +1,10 @@
 {
   "torneo": "Futbolito Stadio Italiano 2026",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-02",
   "puntos": {
     "victoria": 3,
     "empate": 1,
     "derrota": 0
-  },
-  "aviso": {
-    "titulo": "Fechas por confirmar",
-    "texto": "El Futbolito se aplazó. Las fechas y horarios que ves son los originales y se actualizarán apenas la organización confirme el nuevo calendario.",
-    "huella": "152c0a36605fb577"
   },
   "categorias": [
     {
@@ -20,15 +15,23 @@
         "Lazio",
         "Napoli",
         "Vecchia",
-        "Scuola Junior"
+        "Scuola Junior",
+        "Lombardia F.C."
       ],
       "fechas": [
         {
           "nombre": "Fecha 1",
           "fase": "Fase regular",
-          "dia": "2026-11-29",
-          "libre": "Napoli",
+          "dia": "2026-12-06",
           "partidos": [
+            {
+              "hora": "17:00",
+              "cancha": 2,
+              "local": "Napoli",
+              "visita": "Lombardia F.C.",
+              "gl": null,
+              "gv": null
+            },
             {
               "hora": "18:00",
               "cancha": 1,
@@ -50,8 +53,7 @@
         {
           "nombre": "Fecha 2",
           "fase": "Fase regular",
-          "dia": "2026-12-05",
-          "libre": "Scuola Junior",
+          "dia": "2026-12-12",
           "partidos": [
             {
               "hora": "18:00",
@@ -68,14 +70,21 @@
               "visita": "Lazio",
               "gl": null,
               "gv": null
+            },
+            {
+              "hora": "19:00",
+              "cancha": 1,
+              "local": "Scuola Junior",
+              "visita": "Lombardia F.C.",
+              "gl": null,
+              "gv": null
             }
           ]
         },
         {
           "nombre": "Fecha 3",
           "fase": "Fase regular",
-          "dia": "2026-12-07",
-          "libre": "Lazio",
+          "dia": "2026-12-15",
           "partidos": [
             {
               "hora": "20:00",
@@ -92,58 +101,81 @@
               "visita": "Scuola Junior",
               "gl": null,
               "gv": null
+            },
+            {
+              "hora": "21:00",
+              "cancha": 1,
+              "local": "Lombardia F.C.",
+              "visita": "Lazio",
+              "gl": null,
+              "gv": null
             }
           ]
         },
         {
           "nombre": "Fecha 4",
           "fase": "Fase regular",
-          "dia": "2026-12-13",
-          "libre": "Vecchia",
+          "dia": "2026-12-18",
           "partidos": [
             {
-              "hora": "18:00",
-              "cancha": 1,
-              "local": "Internazionale",
-              "visita": "Scuola Junior",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "18:00",
+              "hora": "19:00",
               "cancha": 2,
               "local": "Lazio",
               "visita": "Napoli",
               "gl": null,
               "gv": null
-            }
-          ]
-        },
-        {
-          "nombre": "Cuartos de final (ida)",
-          "fase": "Playoffs",
-          "dia": "2026-12-19",
-          "partidos": [
+            },
             {
-              "hora": "18:00",
+              "hora": "20:00",
               "cancha": 1,
-              "local": null,
-              "visita": null,
+              "local": "Vecchia",
+              "visita": "Lombardia F.C.",
               "gl": null,
               "gv": null
             },
             {
-              "hora": "19:00",
-              "cancha": 1,
-              "local": null,
-              "visita": null,
+              "hora": "20:00",
+              "cancha": 2,
+              "local": "Internazionale",
+              "visita": "Scuola Junior",
               "gl": null,
               "gv": null
             }
           ]
         },
         {
-          "nombre": "Cuartos de final (vuelta)",
+          "nombre": "Fecha 5",
+          "fase": "Fase regular",
+          "dia": "2026-12-20",
+          "partidos": [
+            {
+              "hora": "18:00",
+              "cancha": 1,
+              "local": "Vecchia",
+              "visita": "Napoli",
+              "gl": null,
+              "gv": null
+            },
+            {
+              "hora": "20:00",
+              "cancha": 1,
+              "local": "Internazionale",
+              "visita": "Lombardia F.C.",
+              "gl": null,
+              "gv": null
+            },
+            {
+              "hora": "20:00",
+              "cancha": 2,
+              "local": "Lazio",
+              "visita": "Scuola Junior",
+              "gl": null,
+              "gv": null
+            }
+          ]
+        },
+        {
+          "nombre": "Cuartos de final",
           "fase": "Playoffs",
           "dia": "2026-12-22",
           "partidos": [
@@ -158,6 +190,14 @@
             {
               "hora": "21:00",
               "cancha": 2,
+              "local": null,
+              "visita": null,
+              "gl": null,
+              "gv": null
+            },
+            {
+              "hora": "22:00",
+              "cancha": 1,
               "local": null,
               "visita": null,
               "gl": null,
@@ -212,8 +252,6 @@
       "nombre": "Senior-Super",
       "equipos": [
         "Tanqueray",
-        "Inter F.C.",
-        "Quaranta Milan",
         "Cagliari Senior",
         "Match Point",
         "La Cossa Nostra",
@@ -224,20 +262,20 @@
         {
           "nombre": "Fecha 1",
           "fase": "Fase regular",
-          "dia": "2026-11-28",
+          "dia": "2026-12-05",
           "partidos": [
             {
               "hora": "17:00",
               "cancha": 1,
               "local": "Tanqueray",
-              "visita": "Inter F.C.",
+              "visita": "Sampdoria",
               "gl": null,
               "gv": null
             },
             {
               "hora": "17:00",
               "cancha": 2,
-              "local": "Quaranta Milan",
+              "local": "Match Point",
               "visita": "Cagliari Senior",
               "gl": null,
               "gv": null
@@ -245,16 +283,8 @@
             {
               "hora": "18:00",
               "cancha": 1,
-              "local": "Match Point",
+              "local": "Scuola Senior",
               "visita": "La Cossa Nostra",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "18:00",
-              "cancha": 2,
-              "local": "Sampdoria",
-              "visita": "Scuola Senior",
               "gl": null,
               "gv": null
             }
@@ -263,37 +293,29 @@
         {
           "nombre": "Fecha 2",
           "fase": "Fase regular",
-          "dia": "2026-12-03",
+          "dia": "2026-12-11",
           "partidos": [
             {
-              "hora": "20:00",
+              "hora": "21:00",
               "cancha": 1,
-              "local": "Tanqueray",
+              "local": "Sampdoria",
               "visita": "Cagliari Senior",
               "gl": null,
               "gv": null
             },
             {
-              "hora": "20:00",
+              "hora": "21:00",
               "cancha": 2,
-              "local": "Inter F.C.",
+              "local": "Match Point",
               "visita": "La Cossa Nostra",
               "gl": null,
               "gv": null
             },
             {
-              "hora": "21:00",
+              "hora": "22:00",
               "cancha": 1,
-              "local": "Quaranta Milan",
+              "local": "Tanqueray",
               "visita": "Scuola Senior",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "21:00",
-              "cancha": 2,
-              "local": "Sampdoria",
-              "visita": "Match Point",
               "gl": null,
               "gv": null
             }
@@ -302,20 +324,20 @@
         {
           "nombre": "Fecha 3",
           "fase": "Fase regular",
-          "dia": "2026-12-06",
+          "dia": "2026-12-13",
           "partidos": [
             {
               "hora": "19:00",
               "cancha": 1,
               "local": "Match Point",
-              "visita": "Quaranta Milan",
+              "visita": "Tanqueray",
               "gl": null,
               "gv": null
             },
             {
               "hora": "19:00",
               "cancha": 2,
-              "local": "Inter F.C.",
+              "local": "Scuola Senior",
               "visita": "Sampdoria",
               "gl": null,
               "gv": null
@@ -324,14 +346,6 @@
               "hora": "20:00",
               "cancha": 1,
               "local": "Cagliari Senior",
-              "visita": "Scuola Senior",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "20:00",
-              "cancha": 2,
-              "local": "Tanqueray",
               "visita": "La Cossa Nostra",
               "gl": null,
               "gv": null
@@ -341,12 +355,12 @@
         {
           "nombre": "Fecha 4",
           "fase": "Fase regular",
-          "dia": "2026-12-10",
+          "dia": "2026-12-17",
           "partidos": [
             {
               "hora": "21:00",
               "cancha": 1,
-              "local": "Cagliari Senior",
+              "local": "Scuola Senior",
               "visita": "Match Point",
               "gl": null,
               "gv": null
@@ -355,21 +369,13 @@
               "hora": "21:00",
               "cancha": 2,
               "local": "Tanqueray",
-              "visita": "Scuola Senior",
+              "visita": "Cagliari Senior",
               "gl": null,
               "gv": null
             },
             {
               "hora": "22:00",
               "cancha": 1,
-              "local": "Inter F.C.",
-              "visita": "Quaranta Milan",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "22:00",
-              "cancha": 2,
               "local": "La Cossa Nostra",
               "visita": "Sampdoria",
               "gl": null,
@@ -380,13 +386,13 @@
         {
           "nombre": "Fecha 5",
           "fase": "Fase regular",
-          "dia": "2026-12-12",
+          "dia": "2026-12-19",
           "partidos": [
             {
               "hora": "19:00",
               "cancha": 1,
               "local": "La Cossa Nostra",
-              "visita": "Quaranta Milan",
+              "visita": "Tanqueray",
               "gl": null,
               "gv": null
             },
@@ -394,101 +400,15 @@
               "hora": "19:00",
               "cancha": 2,
               "local": "Cagliari Senior",
-              "visita": "Inter F.C.",
+              "visita": "Scuola Senior",
               "gl": null,
               "gv": null
             },
             {
               "hora": "20:00",
               "cancha": 1,
-              "local": "Scuola Senior",
-              "visita": "Match Point",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "20:00",
-              "cancha": 2,
-              "local": "Tanqueray",
-              "visita": "Sampdoria",
-              "gl": null,
-              "gv": null
-            }
-          ]
-        },
-        {
-          "nombre": "Fecha 6",
-          "fase": "Fase regular",
-          "dia": "2026-12-17",
-          "partidos": [
-            {
-              "hora": "20:00",
-              "cancha": 1,
-              "local": "Tanqueray",
-              "visita": "Match Point",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "20:00",
-              "cancha": 2,
               "local": "Sampdoria",
-              "visita": "Quaranta Milan",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "21:00",
-              "cancha": 1,
-              "local": "Scuola Senior",
-              "visita": "Inter F.C.",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "21:00",
-              "cancha": 2,
-              "local": "La Cossa Nostra",
-              "visita": "Cagliari Senior",
-              "gl": null,
-              "gv": null
-            }
-          ]
-        },
-        {
-          "nombre": "Fecha 7",
-          "fase": "Fase regular",
-          "dia": "2026-12-20",
-          "partidos": [
-            {
-              "hora": "17:00",
-              "cancha": 1,
-              "local": "Quaranta Milan",
-              "visita": "Tanqueray",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "17:00",
-              "cancha": 2,
-              "local": "Sampdoria",
-              "visita": "Cagliari Senior",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "18:00",
-              "cancha": 1,
-              "local": "Match Point",
-              "visita": "Inter F.C.",
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "18:00",
-              "cancha": 2,
-              "local": "Scuola Senior",
-              "visita": "La Cossa Nostra",
+              "visita": "Match Point",
               "gl": null,
               "gv": null
             }
@@ -498,24 +418,7 @@
           "nombre": "Fecha recuperativa",
           "fase": "Fase regular",
           "dia": "2026-12-21",
-          "partidos": [
-            {
-              "hora": "20:00",
-              "cancha": 1,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "20:00",
-              "cancha": 2,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            }
-          ]
+          "partidos": []
         },
         {
           "nombre": "Cuartos de final",
@@ -541,14 +444,6 @@
             {
               "hora": "22:00",
               "cancha": 1,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "22:00",
-              "cancha": 2,
               "local": null,
               "visita": null,
               "gl": null,
@@ -611,10 +506,10 @@
         {
           "nombre": "Fecha 1",
           "fase": "Fase regular",
-          "dia": "2026-11-28",
+          "dia": "2026-12-05",
           "partidos": [
             {
-              "hora": "19:00",
+              "hora": "18:00",
               "cancha": 1,
               "local": "Tanque Invecchiato",
               "visita": "Cagliari Dorados",
@@ -623,7 +518,7 @@
             },
             {
               "hora": "19:00",
-              "cancha": 2,
+              "cancha": 1,
               "local": "Acheronte",
               "visita": "Scuola Dorados",
               "gl": null,
@@ -634,10 +529,10 @@
         {
           "nombre": "Fecha 2",
           "fase": "Fase regular",
-          "dia": "2026-12-03",
+          "dia": "2026-12-11",
           "partidos": [
             {
-              "hora": "22:00",
+              "hora": "20:00",
               "cancha": 1,
               "local": "Tanque Invecchiato",
               "visita": "Acheronte",
@@ -645,7 +540,7 @@
               "gv": null
             },
             {
-              "hora": "22:00",
+              "hora": "20:00",
               "cancha": 2,
               "local": "Cagliari Dorados",
               "visita": "Scuola Dorados",
@@ -657,7 +552,7 @@
         {
           "nombre": "Fecha 3",
           "fase": "Fase regular",
-          "dia": "2026-12-06",
+          "dia": "2026-12-13",
           "partidos": [
             {
               "hora": "18:00",
@@ -680,7 +575,7 @@
         {
           "nombre": "Fecha 4",
           "fase": "Fase regular",
-          "dia": "2026-12-10",
+          "dia": "2026-12-17",
           "partidos": [
             {
               "hora": "20:00",
@@ -703,7 +598,7 @@
         {
           "nombre": "Fecha 5",
           "fase": "Fase regular",
-          "dia": "2026-12-12",
+          "dia": "2026-12-19",
           "partidos": [
             {
               "hora": "18:00",
@@ -726,10 +621,10 @@
         {
           "nombre": "Fecha 6",
           "fase": "Fase regular",
-          "dia": "2026-12-17",
+          "dia": "2026-12-22",
           "partidos": [
             {
-              "hora": "22:00",
+              "hora": "20:00",
               "cancha": 1,
               "local": "Cagliari Dorados",
               "visita": "Acheronte",
@@ -737,7 +632,7 @@
               "gv": null
             },
             {
-              "hora": "22:00",
+              "hora": "20:00",
               "cancha": 2,
               "local": "Tanque Invecchiato",
               "visita": "Scuola Dorados",
@@ -749,7 +644,7 @@
         {
           "nombre": "Semifinal",
           "fase": "Playoffs",
-          "dia": "2026-12-20",
+          "dia": "2026-12-26",
           "partidos": [
             {
               "hora": "18:00",
@@ -801,10 +696,10 @@
         {
           "nombre": "Fecha 1",
           "fase": "Fase regular",
-          "dia": "2026-12-02",
+          "dia": "2026-12-06",
           "partidos": [
             {
-              "hora": "20:00",
+              "hora": "19:00",
               "cancha": 1,
               "local": "Pantere Bianche",
               "visita": "Pink Demon",
@@ -812,7 +707,7 @@
               "gv": null
             },
             {
-              "hora": "20:00",
+              "hora": "19:00",
               "cancha": 2,
               "local": "Ragazze di Fuoco",
               "visita": "Scuola Fem",
@@ -824,7 +719,7 @@
         {
           "nombre": "Fecha 2",
           "fase": "Fase regular",
-          "dia": "2026-12-05",
+          "dia": "2026-12-12",
           "partidos": [
             {
               "hora": "17:00",
@@ -847,7 +742,7 @@
         {
           "nombre": "Fecha 3",
           "fase": "Fase regular",
-          "dia": "2026-12-09",
+          "dia": "2026-12-16",
           "partidos": [
             {
               "hora": "20:00",
@@ -870,7 +765,7 @@
         {
           "nombre": "Fecha 4",
           "fase": "Fase regular",
-          "dia": "2026-12-13",
+          "dia": "2026-12-20",
           "partidos": [
             {
               "hora": "19:00",
@@ -893,7 +788,7 @@
         {
           "nombre": "Fecha 5",
           "fase": "Fase regular",
-          "dia": "2026-12-16",
+          "dia": "2026-12-21",
           "partidos": [
             {
               "hora": "20:00",
@@ -916,10 +811,10 @@
         {
           "nombre": "Fecha 6",
           "fase": "Fase regular",
-          "dia": "2026-12-19",
+          "dia": "2026-12-23",
           "partidos": [
             {
-              "hora": "17:00",
+              "hora": "20:00",
               "cancha": 1,
               "local": "Scuola Fem",
               "visita": "Pink Demon",
@@ -927,56 +822,10 @@
               "gv": null
             },
             {
-              "hora": "17:00",
+              "hora": "20:00",
               "cancha": 2,
               "local": "Ragazze di Fuoco",
               "visita": "Pantere Bianche",
-              "gl": null,
-              "gv": null
-            }
-          ]
-        },
-        {
-          "nombre": "Fecha recuperativa",
-          "fase": "Fase regular",
-          "dia": "2026-12-21",
-          "partidos": [
-            {
-              "hora": "19:00",
-              "cancha": 1,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "19:00",
-              "cancha": 2,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            }
-          ]
-        },
-        {
-          "nombre": "Cuartos de final",
-          "fase": "Playoffs",
-          "dia": "2026-12-22",
-          "partidos": [
-            {
-              "hora": "20:00",
-              "cancha": 1,
-              "local": null,
-              "visita": null,
-              "gl": null,
-              "gv": null
-            },
-            {
-              "hora": "20:00",
-              "cancha": 2,
-              "local": null,
-              "visita": null,
               "gl": null,
               "gv": null
             }

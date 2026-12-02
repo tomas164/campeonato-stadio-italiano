@@ -99,7 +99,7 @@
       : `<span>${fechaTexto(f.dia)}</span>`;
     return `<div class="fecha">
       <div class="fecha-head"><strong>${esc(f.nombre)}</strong>${dia}${tag}</div>
-      ${f.partidos.map((p) => partidoHTML(p, cat, f)).join("")}${libre}
+      ${f.partidos.length ? f.partidos.map((p) => partidoHTML(p, cat, f)).join("") : `<div class="libre">Partidos por definir</div>`}${libre}
     </div>`;
   }
 
