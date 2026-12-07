@@ -52,8 +52,14 @@
     <div id="aviso" role="status"></div>
 
     <section id="proximos" class="card destacada">
-      <h2>Próxima fecha <span>Prossima giornata</span></h2>
-      <div id="proximos-body"></div>
+      <div class="destacada-head">
+        <h2 id="proximos-titulo">Próxima fecha <span>Prossima giornata</span></h2>
+        <div class="vista-tabs" id="vista-tabs" role="tablist" aria-label="Fecha a mostrar">
+          <button type="button" role="tab" data-vista="ultima" aria-controls="proximos-body">Última fecha</button>
+          <button type="button" role="tab" data-vista="proxima" aria-controls="proximos-body">Próxima fecha</button>
+        </div>
+      </div>
+      <div id="proximos-body" role="tabpanel"></div>
     </section>
 
     <section class="fotos" aria-label="Fotos del Futbolito">

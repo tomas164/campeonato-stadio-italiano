@@ -103,16 +103,57 @@
     </div>`;
   }
 
+  // Tarjeta destacada con pestañas «Última fecha» / «Próxima fecha».
+  let vista = null; // null = elegir sola; si la persona toca una pestaña, se respeta.
+  let catActual = null;
+  const TITULOS = {
+    ultima: `Última fecha <span>Ultima giornata</span>`,
+    proxima: `Próxima fecha <span>Prossima giornata</span>`,
+  };
+
+  function diasEntre(a, b) {
+    const d = (iso) => { const [y, m, dd] = iso.split("-").map(Number); return Date.UTC(y, m - 1, dd); };
+    return Math.round((d(b) - d(a)) / 86400000);
+  }
+
+  function renderDestacada(cat) {
+    catActual = cat;
+    const hoy = hoyISO();
+    const proxima = cat.fechas.find((f) => f.dia >= hoy);
+    const ultima = [...cat.fechas].reverse().find((f) => f.dia < hoy);
+    // Por defecto: los dos días siguientes a una fecha se muestran sus resultados; si no, lo que viene.
+    const sola = ultima && (!proxima || diasEntre(ultima.dia, hoy) <= 2) ? "ultima" : "proxima";
+    const v = vista && (vista === "ultima" ? ultima : true) ? vista : sola;
+
+    document.querySelectorAll("#vista-tabs button").forEach((b) => {
+      b.setAttribute("aria-selected", String(b.dataset.vista === v));
+      b.disabled = b.dataset.vista === "ultima" && !ultima;
+    });
+    document.getElementById("proximos-titulo").innerHTML = TITULOS[v];
+
+    let html;
+    if (v === "ultima") {
+      const pendientes = ultima.partidos.length && !ultima.partidos.some(jugado);
+      html = fechaHTML(ultima, cat) + (pendientes ? `<p class="nota">Los resultados aparecerán aquí apenas se carguen en la planilla oficial.</p>` : "");
+    } else {
+      html = proxima ? fechaHTML(proxima, cat) : `<p class="vacio">El campeonato de esta categoría ya terminó.</p>`;
+    }
+    document.getElementById("proximos-body").innerHTML = html;
+  }
+
+  document.getElementById("vista-tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b || b.disabled || !catActual) return;
+    vista = b.dataset.vista;
+    renderDestacada(catActual);
+  });
+
   function render(catId) {
     const cat = datos.categorias.find((c) => c.id === catId) || datos.categorias[0];
 
     document.querySelectorAll("#categorias button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.id === cat.id)));
 
-    const hoy = hoyISO();
-    const proxima = cat.fechas.find((f) => f.dia >= hoy);
-    document.getElementById("proximos-body").innerHTML = proxima
-      ? fechaHTML(proxima, cat)
-      : `<p class="vacio">El campeonato de esta categoría ya terminó.</p>`;
+    renderDestacada(cat);
 
     const filas = calcularPosiciones(cat).map((r, i) => `<tr class="${i === 0 && r.pts > 0 ? "primo" : ""}">
       <td class="pos">${i + 1}</td><td class="eq">${esc(r.equipo)}</td><td>${r.pj}</td><td>${r.pg}</td><td>${r.pe}</td><td>${r.pp}</td>
